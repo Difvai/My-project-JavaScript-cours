@@ -1,0 +1,41 @@
+{
+    "name": "lyapidevskii-react",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "oxlint src",
+        "preview": "vite preview",
+        "serve": "vite",
+        "typecheck": "tsc -b",
+        "lint:fix": "oxlint --fix src",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "test": "vitest run"
+    },
+    "dependencies": {
+        "react": "19.3.1",
+        "react-dom": "19.3.1"
+    },
+    "devDependencies": {
+        "@types/node": "24.19.2",
+        "@types/react": "19.3.0",
+        "@types/react-dom": "19.3.0",
+        "@vitejs/plugin-react": "6.2.1",
+        "oxlint": "1.91.0",
+        "typescript": "7.0.2",
+        "vite": "8.3.6",
+        "prettier": "^3.6.2",
+        "vitest": "^4.0.0",
+        "@testing-library/react": "^16.3.0",
+        "@testing-library/dom": "^10.4.1",
+        "jsdom": "^27.0.0"
+    },
+    "packageManager": "npm@11.19.1",
+    "engines": {
+        "node": ">=24 <25",
+        "npm": ">=11 <12"
+    }
+}
