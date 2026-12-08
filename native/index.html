@@ -1,38 +1,55 @@
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <title>Форма авторизации</title>
-    </head>
-    <body>
-        <header>header</header>
-        <div> <!-- тело между хедером и футером -->
-            <div> <!-- коробка -->
-                <b>Sign in</b>
-                <button>Continue with Google</button>
-                <button>Continue with Apple</button>
-                or
-                <input type="email">
-                <input type="password">
-                <a href="#">Forgot your password?</a>
-                <input type="checkbox"><label>Keep me signed in</label>
-                <button>Sign in</button>
-                <button type="submit">Sign in</button>
-                <button type="reset">Reset</button>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyapidevskii — Вход в аккаунт</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <span class="brand">Lyapidevskii</span>
+    </header>
+
+    <main class="page-content">
+        <form class="login-form" id="login-form" aria-labelledby="login-title" method="post" novalidate>
+            <h1 id="login-title">Вход в аккаунт</h1>
+            <p class="subtitle">Добро пожаловать! Учебная форма.</p>
+
+            <div class="social-buttons">
+                <button class="social-button" type="button" data-provider="Google">Войти через Google</button>
+                <button class="social-button" type="button" data-provider="Apple">Войти через Apple</button>
             </div>
-        </div>
 
-        <footer>footer</footer>
-    </body>
+            <div class="separator">или по почте</div>
+
+            <div class="field">
+                <label for="email">Электронная почта</label>
+                <input id="email" name="email" type="email" aria-describedby="email-error" placeholder="example@mail.ru" autocomplete="username" required>
+                <span class="field-error" id="email-error"></span>
+            </div>
+
+            <div class="field">
+                <label for="password">Пароль</label>
+                <input id="password" name="password" type="password" aria-describedby="password-error" placeholder="Введите пароль" autocomplete="current-password" required minlength="8">
+                <span class="field-error" id="password-error"></span>
+            </div>
+
+            <div class="form-options">
+                <label class="remember">
+                    <input type="checkbox" name="remember" id="remember">
+                    Запомнить меня
+                </label>
+                <button class="text-button" id="forgot-password" type="button">Забыли пароль?</button>
+            </div>
+
+            <button class="submit-button" id="submit-button" type="submit">Войти</button>
+            <button class="text-button logout-button" type="button" id="logout-button" hidden>Выйти из аккаунта</button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <footer class="site-footer">© 2026 Lyapidevskii</footer>
+</body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
